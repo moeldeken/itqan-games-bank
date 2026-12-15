@@ -3,9 +3,9 @@
 One self-contained interactive site (`index.html`, nothing to install):
 pick a grade, then a unit, then a lesson, and play that lesson's games.
 
-- Grades 1–12, Term 2, built from the school's 55-minute lesson preparations
-- 677 lessons, 112 units, 4,000+ quiz questions
+- Grades 1–12, Term 2, organized from the school's 55-minute lesson preparation inventory
+- 677 lessons, 112 units, 4,062 original practice questions
 - Games per lesson: Quiz Race, Word Scramble, Word Pop, Odd One Out, plus a Unit Challenge per unit
 - Works offline once opened; phone-friendly
 
-Open `index.html` in any browser, or serve the folder with GitHub Pages.
+Live site: https://moeldeken.github.io/itqan-games-bank/
