@@ -106,6 +106,68 @@ h1.brand{font-size:clamp(24px,5vw,38px);font-weight:900;letter-spacing:.5px;back
 .count-line{color:var(--dim);font-size:12.5px;font-weight:700;text-align:center;margin-bottom:6px}
 footer{text-align:center;color:var(--dim);font-size:12px;font-weight:600;margin-top:40px;opacity:.75}
 @media (max-width:520px){.grid{grid-template-columns:1fr 1fr}.grid.wide{grid-template-columns:1fr}.stage-head .ttl{white-space:normal;overflow-wrap:anywhere;line-height:1.25}}
+.portal{margin:16px auto 0;max-width:100%;padding:clamp(18px,4vw,40px);border:1px solid var(--line);border-radius:26px;background:radial-gradient(ellipse at right top,#663a9e55,transparent 65%),var(--card)}
+.portal h2{font-size:clamp(27px,5vw,42px);line-height:1.15;margin:10px 0}
+.portal>p,.portal-note,.bloom-meta{color:var(--dim);font-weight:600;font-size:14px}
+.portal-eyebrow{font-size:12px;letter-spacing:.095em;text-transform:uppercase;color:var(--gold2);font-weight:800;display:flex;align-items:center;gap:8px}
+.portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 14px}
+.portal-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:20px;border:1px solid var(--line);border-radius:20px;background:#170d2fb8;color:var(--text);font:inherit;text-align:left;cursor:pointer;min-width:0}
+.portal-card>.ic,.portal-link{color:var(--gold2)}
+.student-card>.ic,.student-card .portal-link{color:#a5f3fc}
+.portal-title{font-size:clamp(18px,3vw,25px);line-height:1.14;font-weight:900}
+.portal-desc{color:var(--dim);font-size:14px;line-height:1.5}
+.portal-link{margin-top:auto;font-size:14px;font-weight:800}
+.portal-card:hover,.band:hover{border-color:var(--gold)}
+.portal-card:focus-visible,.soft-btn:focus-visible,.band:focus-visible,[role="button"]:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.rolebar:empty{display:none}
+.rolebar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;margin:10px 0}
+.mode-chip{background:#673ab447;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;display:inline-flex;align-items:center;gap:6px;font-weight:800}
+.mode-chip>.ic{color:var(--gold2)}
+.soft-btn{font:inherit;font-size:12px;font-weight:800;color:var(--gold2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
+.bloom-shell{border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:14px;background:#21133e}
+.bloom-shell h3{font-size:23px;margin:4px 0}
+.bloom-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:14px}
+.band{display:flex;flex-direction:column;align-items:flex-start;gap:3px;border:1px solid var(--line);border-radius:13px;padding:12px;color:var(--text);background:var(--card);font:inherit;text-align:left;cursor:pointer}
+.band strong{font-size:16px}.band small{line-height:1.4;color:var(--dim);font-size:11px;font-weight:600}.band-0 strong{color:#a7f3d0}.band-1 strong{color:#ffdf80}.band-2 strong{color:#fbcfe8}
+.share-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0}.share-tools [role="status"]{font-size:12px;color:#a7f3d0;font-weight:700}
+.student-url{width:min(350px,90vw);padding:7px;border-radius:6px;font:inherit}
+.teacher-preview{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:14px;background:var(--card)}
+.teacher-preview summary,.create-shell summary{cursor:pointer;color:var(--gold2);font-size:14px;font-weight:800}
+.teacher-band{padding:12px 3px 4px;border-top:1px solid var(--line);margin-top:9px;font-size:13px;line-height:1.65}
+.teacher-band h4{font-size:14px}.teacher-band h4 span,.teacher-key{color:#a7f3d0}.teacher-band p{margin-top:7px}.teacher-band ul{padding-left:20px}
+.tier-feedback{min-height:32px;color:var(--gold2);margin:12px 0;font-size:14px}.btn[hidden]{display:none}.tier-end .btn+.btn{margin-top:12px}
+.create-shell{padding-top:14px}.create-shell h2{font-size:clamp(18px,4vw,28px);line-height:1.4;margin:8px 0}.create-shell h3{margin-top:16px}.create-shell p{font-size:14px;color:var(--dim);margin-top:7px}.create-shell details{margin:14px 0;padding:11px;border:1px solid var(--line);border-radius:12px}
+.rubric label{display:flex;align-items:flex-start;gap:9px;padding:9px;border-radius:8px;border:1px solid var(--line);margin:6px 0;font-size:14px;cursor:pointer}.rubric input{accent-color:var(--gold);width:17px;height:17px;flex:0 0 auto;margin-top:3px}
+@media(max-width:565px){.portal-grid{grid-template-columns:1fr}.portal-card{padding:14px;gap:8px}.bloom-grid{grid-template-columns:1fr}.bloom-grid .band{display:grid;grid-template-columns:70px 1fr;align-items:center}.bloom-grid .band small:last-child{grid-column:2}.student-url{max-width:75vw}}
+.pilot details{margin-top:10px}.pilot summary{color:var(--gold2);font-weight:700;cursor:pointer}.pilot ul{padding-left:22px;font-size:13px;line-height:1.9;margin-top:7px}.pilot a{color:var(--text)}.pilot a:hover{color:var(--gold2)}
+
+body{background:radial-gradient(ellipse at 85% 0,#7e39ba55,transparent 46%),radial-gradient(ellipse at 0 50%,#18599b40,transparent 45%),linear-gradient(152deg,#170d2d,#321554 60%,#211137);background-attachment:fixed}
+header.top .sub {letter-spacing:.025em}
+.portal{background:radial-gradient(ellipse at 100% 0,#8f45e97c,transparent 64%),linear-gradient(130deg,#231645,#442469);box-shadow:0 20px 55px #08041d66}
+.portal-card{border-color:#f9dc8b4d;background:linear-gradient(145deg,#5a3278,#241538 78%)}
+.student-card{border-color:#60e8ff59;background:linear-gradient(145deg,#214d71,#19163d 78%)}
+.portal-card:hover{box-shadow:0 0 28px #b17dff36}
+.auth-wrap{display:grid;grid-template-columns:1fr 1.1fr;max-width:960px;margin:20px auto 0;border:1px solid #d4b0fd55;border-radius:26px;overflow:hidden;background:#1e1338;box-shadow:0 20px 55px #07041180}
+.auth-aside{background:radial-gradient(circle at 85% 10%,#f694db4c,transparent 55%),linear-gradient(145deg,#6342a2,#43236f 66%,#261845);padding:clamp(19px,5vw,36px);border-right:1px solid var(--line)}
+.auth-aside h2{font-size:clamp(24px,4vw,40px);line-height:1.12;margin:14px 0}
+.auth-aside p,.auth-note,.microcopy{font-size:14px;color:var(--dim);line-height:1.5}
+.feature-line{display:flex;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:700}.feature-line .ic{color:#ffd885}
+.auth-body{padding:clamp(18px,4.7vw,35px)}
+.auth-tag{color:#a5f3fc;font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;margin:14px 0 4px}
+.auth-body h3{font-size:clamp(22px,4vw,32px);margin:2px 0 6px}
+.auth-body .btn{margin-top:12px}.auth-body .btn:disabled{cursor:default;color:#a7f3d0;box-shadow:none;transform:none}
+.auth-body label{display:block;margin-top:10px;font-size:13px;font-weight:800;color:var(--gold2)}
+.auth-body select{border:1px solid #c3abf44a;border-radius:12px;background:#271a47;color:var(--text);width:100%;padding:10px;margin-top:5px;font:inherit;font-size:14px}
+.select-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.microcopy{font-size:11px;margin:11px 0 0}.role-actions{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.progress-panel{padding-top:12px}.progress-panel h2{font-size:30px;line-height:1.2;margin:9px 0}.progress-panel p{font-size:14px;color:var(--dim)}.progress-panel .portal-eyebrow{color:var(--gold2)}
+.empty-progress{margin:14px 0;padding:18px;border:1px dashed var(--line);border-radius:16px;color:var(--dim);font-size:14px}
+.result-list{list-style:none;margin:14px 0}.result-list li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 10px;padding:11px;border:1px solid var(--line);border-radius:12px;margin:7px 0;background:var(--card)}.result-list small{grid-row:2;color:var(--dim)}.result-list span{grid-column:2;grid-row:1 / span 2;color:#a7f3d0;font-weight:800}.demo-saved{font-size:12px;color:#a7f3d0}
+@media(max-width:660px){.auth-wrap{grid-template-columns:1fr}.auth-aside{border-right:none;border-bottom:1px solid var(--line)}.auth-aside .feature-line{display:none}}
+html{background:#211137}
+@media(max-width:660px){body{background-attachment:scroll}body:has(.auth-wrap) header.top{padding-top:12px}body:has(.auth-wrap) header.top .logobadge{padding:7px 12px;margin-bottom:7px}body:has(.auth-wrap) header.top .logobadge img{width:104px}.auth-wrap{margin-top:10px}}
+
+.site-preview{font-size:12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;padding:8px 12px;margin-top:8px;border:1px solid #ffdf8055;border-radius:13px;background:#251841;color:#f6e9ff}.site-preview strong{color:#ffdf80}.preview-classic .portal-note{margin-top:8px}.preview-classic .soft-btn{font-size:13px}@media(max-width:565px){body:has(.portal) header.top{padding-top:12px}body:has(.portal) header.top .logobadge{padding:7px 12px;margin-bottom:7px}body:has(.portal) header.top .logobadge img{width:114px}.portal{margin-top:10px}.portal-grid{margin-top:14px}}
 </style>
 </head>
 <body>
@@ -116,7 +178,9 @@ footer{text-align:center;color:var(--dim);font-size:12px;font-weight:600;margin-
   <div class="sub">English Department &bull; Term 2 &bull; A game arcade for every lesson</div>
 </header>
 <div class="wrap">
-  <div class="crumbs" id="crumbs"></div>
+  <div class="rolebar" id="rolebar"></div>
+  <nav aria-label="Lesson path" class="crumbs" id="crumbs"></nav>
+  <div class="site-preview" role="note"><strong>Trial version</strong><span>Sample accounts only. No real registration or school score storage.</span></div>
   <main id="app"></main>
   <footer>Itqan Attarbiah Schools &bull; English Department &bull; 683 lessons &bull; 112 units &bull; Grades 1&ndash;12</footer>
 </div>
@@ -176,29 +240,31 @@ function grade(g){return DATA.grades.find(x=>x.g===g);}
 const unitKey=U=>U.key??U.u, lessonKey=L=>L.key??L.n;
 function unit(g,u){return grade(g).units.find(x=>unitKey(x)===u);}
 function lesson(g,u,n){return unit(g,u).lessons.find(x=>lessonKey(x)===n);}
-function saveHash(){let h="#";if(nav.g){h+="g="+nav.g;if(nav.u!=null){h+="&u="+nav.u;if(nav.l!=null)h+="&l="+nav.l;}}history.replaceState(null,"",h);}
-function viewGrades(){nav={g:null,u:null,l:null};saveHash();setCrumbs([["All grades",viewGrades]]);
-  let html="";
+function saveHash(){const p=new URLSearchParams();if(portalMode&&!guestClassic)p.set('mode',portalMode);if(nav.g)p.set('g',nav.g);if(nav.u!=null)p.set('u',nav.u);if(nav.l!=null)p.set('l',nav.l);history.replaceState(null,'','#'+p.toString());}
+function cards(selector,fn){app.querySelectorAll(selector).forEach(c=>{c.tabIndex=0;c.setAttribute('role','button');c.onclick=()=>fn(c);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();}};});}
+function viewGrades(){if(!portalMode)portalMode='student';roleBar();nav={g:null,u:null,l:null};saveHash();setCrumbs([["All grades",viewGrades]]);
+  let html=bloomPilot();
   for(const s of STAGE_NAMES){const gs=s.slice(0,-1).filter(g=>grade(g));if(!gs.length)continue;
     html+=`<div class="stage-title">${s[s.length-1]} stage</div><div class="grid">`;
     for(const g of gs){const G=grade(g);const nl=G.units.reduce((a,u)=>a+u.lessons.length,0);const books=[...new Set(G.units.map(u=>u.book))].join(" • ");
       html+=`<div class="card" data-g="${g}"><span class="tag">${G.units.length} units</span><div class="gradebadge">${g}</div><h3>Grade ${g}</h3><p>${nl} lessons<br>${esc(books)}</p></div>`;}
     html+="</div>";}
   app.innerHTML=html;
-  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>viewUnits(+c.dataset.g));}
+  cards('.card',c=>viewUnits(+c.dataset.g));}
 function viewUnits(g){nav={g:g,u:null,l:null};saveHash();const G=grade(g);setCrumbs([["All grades",viewGrades],["Grade "+g,()=>viewUnits(g)]]);
   let html=`<div class="hero"><h2><span class="gradebadge sm">${g}</span> Grade ${g} <span style="font-size:14px;color:var(--dim);font-weight:700">&bull; ${stageOf(g)}</span></h2><div class="meta">Pick a unit, then a lesson &mdash; every lesson has its own arcade of games.</div></div><div class="grid wide">`;
   for(const u of G.units){html+=`<div class="card" data-u="${unitKey(u)}"><span class="tag">${u.lessons.length} lessons</span><div class="big">${icon("box",38)}</div><h3>${esc(u.title)}</h3><p>${esc(u.book)}${u.u<90?" &bull; Unit "+u.u:""}</p></div>`;}
   html+="</div>";app.innerHTML=html;
-  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>viewLessons(g,+c.dataset.u));}
+  cards('.card',c=>viewLessons(g,+c.dataset.u));}
 function viewLessons(g,u){nav={g:g,u:u,l:null};saveHash();const U=unit(g,u);setCrumbs([["All grades",viewGrades],["Grade "+g,()=>viewUnits(g)],[U.title,()=>viewLessons(g,u)]]);
   let html=`<div class="hero"><h2>${esc(U.title)}</h2><div class="meta">${esc(U.book)} &bull; ${U.lessons.length} lessons &bull; ${U.quiz.length} quiz questions</div><div style="margin-top:14px"><button class="btn" id="uchal">${icon("trophy",20)} Unit Challenge &mdash; mixed quiz</button></div></div><div class="grid wide">`;
   for(const l of U.lessons){const ic=icon(SKILL_ICON[l.skill]||"star",36);const sk=["Words","Vocabulary","Grammar","Phonics","Reading","Story"].includes(l.skill)?l.skill:"other";
     html+=`<div class="card" data-l="${lessonKey(l)}"><div class="big">${ic}</div><h3>${U.u>=90?"Extra lesson "+lessonKey(l):"Lesson "+l.n}</h3><p>${esc(l.title)}</p><span class="lesson-skill skill-${sk} ${sk==="other"?"other":""}">${esc(l.skill)}</span></div>`;}
   html+="</div>";app.innerHTML=html;
   $('#uchal').onclick=()=>playUnitChallenge(g,u);
-  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>viewLesson(g,u,+c.dataset.l));}
+  cards('.card',c=>viewLesson(g,u,+c.dataset.l));}
 function viewLesson(g,u,n){nav={g:g,u:u,l:n};saveHash();const U=unit(g,u),L=lesson(g,u,n);setCrumbs([["All grades",viewGrades],["Grade "+g,()=>viewUnits(g)],[U.title,()=>viewLessons(g,u)],[U.u>=90?"Extra lesson "+n:"Lesson "+L.n,()=>viewLesson(g,u,n)]]);
+  const pack=BLOOM_DATA[bloomKey(g,u,n)];
   const games=[];
   if(L.quiz.length>=3)games.push({id:"race",icon:icon("race",40),name:"Quiz Race",desc:`${L.quiz.length} questions &bull; beat the clock, build a streak`});
   const scrambleCount=scrambleWords(L).length,popCount=wordTargets(L,4).length;
@@ -206,10 +272,11 @@ function viewLesson(g,u,n){nav={g:g,u:u,l:n};saveHash();const U=unit(g,u),L=less
   if(popCount>=4 && otherWords(g,u,L.words.concat(L.vocab),1).length)games.push({id:"pop",icon:icon("balloon",40),name:"Word Pop",desc:`${Math.min(6,popCount)} words &bull; pop only this lesson's words`});
   if(wordTargets(L,3).length>=3 && otherWords(g,u,L.words.concat(L.vocab),1).length)games.push({id:"odd",icon:icon("search",40),name:"Odd One Out",desc:"Spot the word that does not belong"});
   games.push({id:"uchal",icon:icon("trophy",40),name:"Unit Challenge",desc:`Mixed ${esc(U.title)} quiz &bull; ${Math.min(10,U.quiz.length)} questions`});
-  let html=`<div class="hero"><h2>${icon(SKILL_ICON[L.skill]||"star",30)} ${esc(L.title)}</h2><div class="meta">Grade ${g} &bull; ${esc(U.book)} &bull; ${esc(U.title)} &bull; ${U.u>=90?"Extra lesson "+n:"Lesson "+L.n}</div></div><div class="grid wide">`;
+  let html=`<div class="hero"><h2>${icon(SKILL_ICON[L.skill]||"star",30)} ${esc(L.title)}</h2><div class="meta">Grade ${g} &bull; ${esc(U.book)} &bull; ${esc(U.title)} &bull; ${U.u>=90?"Extra lesson "+n:"Lesson "+L.n}</div></div>${bloomSection(pack)}<h3 class="stage-title">Classic games</h3><div class="grid wide">`;
   for(const gm of games){html+=`<div class="card game-card" data-gm="${gm.id}"><div class="big icwrap">${gm.icon}</div><h3>${gm.name}</h3><p>${gm.desc}</p></div>`;}
   html+="</div>";app.innerHTML=html;
-  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>{const id=c.dataset.gm;
+  bindBloom(g,u,n,pack);
+  cards('.game-card',c=>{const id=c.dataset.gm;
     if(id==="race")playQuizRace(g,u,n);else if(id==="scramble")playScramble(g,u,n);else if(id==="pop")playWordPop(g,u,n);else if(id==="odd")playOdd(g,u,n);else playUnitChallenge(g,u);});}
 /* ---------- stage helpers ---------- */
 let stageRevision=0, stageCleanup=null;
@@ -323,10 +390,140 @@ function playOdd(g,u,n){const L=lesson(g,u,n),U=unit(g,u);
       i++;afterStage(next,1100);});}
   function end(){body.innerHTML=`<div class="end"><div class="emoji" style="color:var(--gold)">${icon("search",64)}</div><h2>Sharp eyes!</h2><div class="score-big">${score}</div><p>${i} rounds played</p><button class="btn big" id="back">Back to games</button></div>`;if(score>=400){confetti();sWin();}$('#back').onclick=closeStage;}
   next();}
+const BLOOM_DATA={"4/12/1":{"mc":[["Which word names a pain in your head?","headache","cough","fever","toothache","A headache is pain in your head."],["A classmate says, ‘It hurts to swallow.’ What does this most likely mean?","They have a sore throat.","They have a sore ankle.","Their tooth is loose.","They have an earache.","A sore throat can make swallowing hurt."],["Choose the sentence that tells a teacher the problem clearly.","I have a headache. May I sit down?","I am a headache and I sit.","I have a chair in my head.","There is a headache on the table.","Use ‘I have a headache’ to describe the symptom."],["Lina says, ‘My tooth hurts.’ Salma says, ‘I can't stop coughing.’ What is different?","Lina describes pain; Salma describes something she keeps doing.","Both describe pain in a tooth.","Only Lina tells us what hurts and Salma gives no symptom.","They both describe a cough.","A toothache describes pain; coughing is an action."],["Which note best helps an adult understand what happened?","My head started hurting after lunch. Could you help me?","Nothing is right today.","Something hurts, maybe.","My friend said I should write a note.","A useful note names the symptom, gives a detail, and asks for help."]],"create":["Write or act out three lines: a student describes a symptom, an adult asks one clear question, and the student answers it.","Name a symptom correctly.","Ask a question that follows the symptom.","Answer the question with a useful detail.","Student: I have a sore throat. Adult: When did it start? Student: It started this morning."]},"5/8/3":{"mc":[["Which word often introduces the condition in a first conditional sentence?","if","than","although","during","‘If’ can introduce the condition."],["In ‘If the bus is late, we will call the school,’ what must happen first?","The bus is late.","We call the school.","The school closes.","The bus has already left.","The condition comes first in this sentence; the call is the result."],["Choose the sentence for a real future possibility.","If I finish my work, I will join the game.","If I will finish my work, I will join the game.","If I finished my work, I will join the game.","If I finishing my work, I join the game.","Use present simple in the if-clause and ‘will’ for the future result."],["Read: ‘If it gets dark, we'll turn on the lights. If it stays bright, we'll keep them off.’ What changes the action?","Whether it gets dark or stays bright","Who turns on the lights","The number of lights","Where the lights are","The conditions are about brightness; the actions are the results."],["Which message best gives the team a practical backup plan if it rains?","If it rains, we'll practise in the school hall.","If it rains, the sky will be cloudy.","If it rains, I will maybe say something.","If it rains, we will know it is raining.","The first message gives a clear action and a place in response to the condition."]],"create":["Plan a class outing. Write two first conditional sentences: one plan if the weather is good and one backup plan if it rains.","State a possible condition in each sentence.","Use the present simple in each if-clause.","Use ‘will’ plus a base verb for each clear result.","If the weather is good, we will eat outside. If it rains, we will have lunch in the hall."]},"5/10/2":{"mc":[["Which word means a figure carved or made from a material like stone?","statue","pot","step","column","A statue represents a person, animal or other figure."],["What does ‘colourful’ tell you about a piece of museum jewellery?","It has several or bright colours.","It has no colour at all.","It is made of paper.","It is hard to carry.","The suffix -ful here means having a lot of colour."],["Visitors can use this map to find the statues. Which word completes ‘The map is ___’?","helpful","helpless","helping","helpfully","‘Helpful’ is an adjective meaning it gives help."],["Compare ‘a stone carving’ and ‘a careful carving.’ What do ‘stone’ and ‘careful’ tell us?","The first tells the material; the second describes how it was made.","Both tell the material.","Both tell how old it is.","The first tells its size; the second tells its colour.","Stone is the material; careful describes the attention given to the carving."],["Which label is most useful next to a small clay pot?","Clay pot. The curved handle made it easier to carry.","A very nice old thing.","Look at this. It is interesting.","An animal from a story.","A good label names the object and describes a visible feature or use."]],"create":["Write a two-sentence museum label for a statue, pot or piece of jewellery. Use at least one -ful adjective and explain a detail a visitor could notice.","Name the museum object clearly.","Use a correctly formed -ful adjective.","Give a specific detail about its appearance or purpose.","This colourful pot has a painted bird on its side. A curved handle made it useful for carrying water."]},"10/7/8":{"mc":[["What do we call a graphic that orders events by date?","A timeline","A transcript","A glossary","A survey","A timeline places events in time order."],["What can a caption add to a picture of a telephone?","A short explanation of what the picture shows","A copy of the entire speech","The page's menu","A list of unrelated dates","A caption links a picture to the point being made."],["Which caption compares past and present communication?","A postcard takes days to travel; a text can arrive in seconds.","This is a postcard on a desk.","This device has a blue cover.","I posted a letter at noon.","The first caption compares the amount of time two methods take."],["One tool requires a delivery route; the other requires an internet connection. Which comparison is the evidence about?","How a message gets from sender to receiver","How long an envelope can stay closed","What the message actually says","Which writer used a longer sentence","The examples explain two delivery systems."],["Which choice best supports a claim about an invention date?","Put the date on the timeline with a credible source next to it.","Print the date in larger letters.","Use a photo with no date or credit.","Use two colours for the same date.","A cited and relevant source supports the date; decoration does not."]],"create":["Draft three captions for a communication timeline. Choose three methods, order them, and explain one change in speed or access.","Put three methods in a defensible order.","Explain one change using a real comparison.","Credit a source for any specific dates or historical claims.","Early letters travelled with a messenger. Telegrams sent text over a wire. Online messages can go to many people at once."]},"10/8/8":{"mc":[["What is a person who gives time without pay called?","A volunteer","An investor","A competitor","A customer","A volunteer offers to help without being paid."],["What does ‘If we had more volunteers, we would visit two centers’ imply?","The team is imagining what extra help would make possible.","Both visits already happened.","The team cannot visit any place.","Every volunteer has already signed up.","The second conditional describes an imagined situation and result."],["Which line uses the second conditional to pitch an improvement?","If we had a second table, we would register people faster.","If we will have a second table, we register faster.","If we have yesterday a second table, we had registered faster.","If we having a second table, we could faster register.","The form is if + past simple, then would + base verb."],["Poster A says ‘Help our project.’ Poster B says ‘Bring a book to the library desk by Friday.’ Why is B easier to act on?","It names an item, a place and a deadline.","It lists every volunteer's name.","It promises a prize in exchange.","It gives a longer history of the charity.","The poster gives three concrete directions missing from Poster A."],["Which plan is strongest for a class that needs 25 donated books in seven days?","Set a drop-off point, give a Friday deadline and count donations each day.","Ask people to bring something sometime, with no set location.","Print a large logo but say nothing about books.","Tell the class the target was reached before counting.","A credible plan gives a clear action and a way to measure progress."]],"create":["Draft a wish-granting campaign poster. Include a measurable goal, one action readers can take, and one imagined impact.","State a measurable goal.","Give people a clear action with a date or location.","Use a correct second conditional sentence to explain the impact.","Goal: 25 books by Friday. Drop one at the library desk. If we reached our goal, we would open a class reading shelf."]},"10/9/8":{"mc":[["What is the money returned after a purchase called?","A refund","A receipt","A discount code","A warranty","A refund gives the customer the money back."],["What does ‘The screen needs to be replaced’ mean?","Someone needs to replace the screen.","The screen needs to replace someone else.","The screen was replaced yesterday.","No one needs to work on the screen.","The passive construction focuses on the screen, not who repairs it."],["Which sentence politely asks for help with a defective item?","Could you check why this kettle won't switch on?","Fix it now and don't ask me anything.","You definitely broke every kettle.","The kettle helps you with a problem.","The first option clearly describes the problem without blaming anyone."],["The receipt confirms a purchase date, while the warranty describes the repair terms. Why might the shop check both?","To see whether this purchase falls within the coverage period.","To find the customer's favourite product.","To know which employee was at lunch.","To see which colour was more popular.","The date and the terms together determine time-based eligibility."],["The customer needs a working lamp tomorrow, but the shop cannot inspect it until next week. Which reply is most useful?","Explain the wait and offer to check what replacement options the policy allows today.","Promise a repair tomorrow without checking.","Repeat the opening hours and end the conversation.","Tell the customer not to ask about alternatives.","The reply is honest about the wait and checks a plausible alternative."]],"create":["Write a short customer-service dialogue. The customer states a specific fault; the assistant checks one relevant detail and offers a clear next step without making unsupported promises.","Describe a specific fault politely.","Ask for a useful detail such as purchase date or proof of purchase.","State a realistic next step in clear English.","Customer: May I ask about this kettle? It won't turn on. Assistant: When did you buy it? Customer: On Saturday. Assistant: With your receipt, I can check the exchange policy."]},"10/10/8":{"mc":[["What is a person who saw an event called?","A witness","A suspect","A presenter","An inventor","A witness saw or observed the event."],["What does ‘Someone might have moved the box’ communicate?","Moving the box is possible, but not proven.","Someone will move the box tomorrow.","The box definitely did not move.","We know exactly who moved the box.","‘Might have’ shows uncertainty about something in the past."],["You have a blurry photo, and the shape resembles a bird. Which report matches your evidence?","The shape might have been a bird.","The shape couldn't have been a bird.","The shape was definitely a bird.","The shape will be a bird tomorrow.","The evidence suggests a bird but does not prove it."],["At 3:00 the cupboard was closed. At 3:20 it was open. Which statement follows from both observations?","The cupboard opened or was opened between the checks.","A named student opened it at exactly 3:10.","The cupboard broke at 3:20.","It was open all afternoon.","The observations bound the time but do not identify the cause."],["Which report gives the strongest reasoning for a wet floor near a window?","A photo shows the window open during rain; the rain may have come in there.","It was probably a prank because pranks are common.","Someone texted about rain yesterday, so the floor was already wet.","A mystery is more interesting if we do not mention evidence.","The first report names observable evidence and keeps the conclusion tentative."]],"create":["Invent a short mystery case file. List two observations and propose two possible explanations. State which explanation fits better and what evidence would let you check.","Separate observations from explanations.","Use past modals to show how sure you are.","Give a reason and one useful follow-up check.","At 4:00 the window was open. At 4:05 the papers were on the floor. Wind might have blown them down; a person could also have moved them. Check whether the camera shows anyone entering."]},"10/11/8":{"mc":[["What is a prototype?","An early model made to test an idea","A final customer review","A list of credits","A museum ticket","A prototype allows inventors to test features before the final product."],["What does ‘If the battery had failed, the device would have stopped’ imply?","It imagines a possible result of a different past condition.","The speaker is promising to charge it tomorrow.","The device will never need a battery.","The statement proves that the battery failed.","The third conditional imagines a different past and its likely result."],["Choose the sentence that correctly links a different past choice to its result.","If they had tested the design earlier, they would have found the fault.","If they have tested earlier, they will find the fault yesterday.","If they would test earlier, they would have find it.","If they test earlier yesterday, they found it tomorrow.","Use had + past participle and would have + past participle."],["Which option distinguishes the invention's design from its impact?","The insulated handle is a design feature; safer use is a possible impact.","Safer use is the material; the handle is a result.","An insulated handle and an impact are always the same thing.","Both phrases only name the inventor.","A design feature is part of the product; impact describes what changes for people."],["A poster says one invention alone changed an entire industry. What is the best revision?","Present evidence for a specific change and acknowledge other factors.","Replace the sources with a bigger picture.","Say it changed the industry twice instead.","Remove dates and details so the claim cannot be checked.","The revision makes a large causal claim more specific and easier to assess."]],"create":["Sketch a three-part poster: the problem, the invention, and what might have happened without it. Support one factual claim and label any speculation.","Explain a problem and how the invention addresses it.","Use a correct third conditional sentence.","Separate evidence from speculation and cite your fact.","Problem: handwritten copies took time. Printing produced many copies. If printers hadn't developed faster methods, books might have spread more slowly. Add a source for the historical claim."]},"10/12/8":{"mc":[["What term means the short title of a news story?","Headline","Transcript","Interviewee","Broadcast time","A headline is a short title that signals the story's main point."],["Why is ‘How did your team prepare?’ more useful than ‘Did you prepare?’ for an interview?","It invites an explanation instead of a yes-or-no response.","It tells the reader the exact final score.","It proves the speaker is right.","It gives a yes-or-no answer automatically.","An open question invites relevant detail."],["Maya said, ‘We finished the mural yesterday.’ Which line reports it correctly?","Maya said that they had finished the mural the day before.","Maya asked if the mural will be finished yesterday.","Maya said that we finish their mural tomorrow.","Maya told that the mural finishes yesterday.","The report shifts ‘finished’ to ‘had finished’ and ‘yesterday’ to ‘the day before.’"],["One source says ‘Forty tickets sold’ and another says ‘about fifty people attended.’ Why can both be true?","Ticket sales and attendance measure different things.","Forty and fifty are the same number.","Attendance always equals ticket sales.","Neither source has said anything measurable.","The two statements describe different measures and may use different counting methods."],["An interviewee makes a claim about attendance that you cannot check. What is the best editorial choice?","Attribute it clearly or leave it out, rather than stating it as confirmed fact.","Rewrite it as a confirmed fact with no attribution.","Add a second unverified number for balance.","Change the answer to sound more certain.","Credible reporting distinguishes verified facts from attributed, unconfirmed claims."]],"create":["Draft a 30-second school news segment. Write a headline, one open interview question, one reported answer and one sentence saying how you would check the key fact.","Give the main event in a clear headline.","Ask an open question and report the answer accurately.","Identify a source that could verify a key fact.","Headline: Students complete a library mural. Question: How did you choose the design? The team lead said they had asked pupils to submit sketches. Check the project notes for the selection process."]}};
+let portalMode = '';
+const BLOOM_BANDS=[
+ {name:'Easy',focus:'Remember & Understand',ids:[0,1]},
+ {name:'Medium',focus:'Apply & Analyze',ids:[2,3]},
+ {name:'Hard',focus:'Evaluate & Create',ids:[4,5]}
+];
+const BLOOM_SKILLS=['Remember','Understand','Apply','Analyze','Evaluate','Create'];
+function bloomKey(g,u,l){return `${g}/${u}/${l}`;}
+function switchPortal(mode){portalMode=mode;closeStage();viewGrades();window.scrollTo(0,0);}
+let demoAccount=null;
+let guestClassic=false;
+const mockPeople={teacher:[['t-a','Demo Teacher A'],['t-b','Demo Teacher B']],student:[['s-a','Falcon','falcon@example.test'],['s-b','Pearl','pearl@example.test']]};
+const DEMO_PROGRESS_KEY='itqan-preview-synthetic-progress-v1';
+function readDemo(){try{const v=JSON.parse(localStorage.getItem(DEMO_PROGRESS_KEY)||'{}');return v&&typeof v==='object'?v:{};}catch{return {};}}
+function accountKey(){return demoAccount?`${demoAccount.mode}/${demoAccount.id}`:'';}
+function demoResults(){const rows=readDemo()[accountKey()];return Array.isArray(rows)?rows:[];}
+function saveMockResult(game,score,possible){
+ if(!demoAccount||!nav.g||nav.u==null||nav.l==null)return;
+ const key=accountKey(),records=readDemo(),U=unit(nav.g,nav.u),L=lesson(nav.g,nav.u,nav.l);
+ const newResult={grade:nav.g,u:nav.u,l:nav.l,lesson:L.title,unit:U.title,game,score,possible};
+ const rows=(records[key]||[]).filter(r=>!(r.grade===newResult.grade&&r.u===newResult.u&&r.l===newResult.l&&r.game===game));
+ records[key]=[newResult,...rows].slice(0,40);
+ try{localStorage.setItem(DEMO_PROGRESS_KEY,JSON.stringify(records));return 'Demo progress saved on this browser.';}catch{return 'This browser could not save demo progress.';}
+}
+function mockAccess(mode,target=null){
+ portalMode='';demoAccount=null;guestClassic=false;nav={g:null,u:null,l:null};closeStage();saveHash();roleBar();crumbs.replaceChildren();
+ const isTeacher=mode==='teacher';
+ app.innerHTML=`<section class="auth-wrap"><aside class="auth-aside"><div class="portal-eyebrow">${icon(isTeacher?'book':'race',22)} Itqan · whole-school preview</div><h2>${isTeacher?'Your own teaching workspace':'Pick up where you left off'}</h2><p>${isTeacher?'Preview lessons, make a student link, and keep your practice activity separate from other teachers.':'Register or sign in, choose your grade, and keep your lesson progress with your account.'}</p><div class="feature-line">${icon('target',21)} Grades 1–12, Term 2</div><div class="feature-line">${icon('star',21)} Easy, Medium and Hard practice</div><div class="feature-line">${icon('flag',21)} No public scores or class list</div></aside><div class="auth-body"><button id="auth-return" class="soft-btn">‹ Both entrances</button><div class="auth-tag">Design preview · demo profiles only</div><h3>${isTeacher?'Teacher sign-in':'Student entrance'}</h3><p class="auth-note">${isTeacher?'In the live version, verify your school identity before choosing your staff record and activating it.':'In the live version, use your own email address to register or sign in, then choose your stage or grade.'}</p>${isTeacher?`<button id="mock-verify" class="btn ghost big">Simulate school Google verification</button><p class="microcopy">School email is a second option when set up. Social providers are not connected in this preview.</p><div id="verified-picker" hidden><label for="mockperson">Choose a demo teacher</label><select id="mockperson">${mockPeople.teacher.map(([id,name])=>`<option value="${id}">${name}</option>`).join('')}</select><button id="mock-enter" class="btn big">Simulate private invitation</button></div>`:`<label for="mockperson">Example email account</label><select id="mockperson">${mockPeople.student.map(([id,_,example])=>`<option value="${id}">${example}</option>`).join('')}</select><button id="mock-enter" class="btn big">Simulate email sign-in</button><button id="mock-register" class="btn ghost big">Simulate creating an account</button><p class="microcopy">Google and Facebook are optional and not connected in this preview.</p>`}<p class="microcopy">No real names, passwords or access codes are collected by this preview.</p></div></section>`;
+ $('#auth-return').onclick=viewPortal;
+ const verify=$('#mock-verify');if(verify)verify.onclick=()=>{verify.disabled=true;verify.textContent='Demo school identity verified';$('#verified-picker').hidden=false;$('#mockperson').focus();};
+ const enter=()=>{
+  const id=$('#mockperson').value;
+  const name=mockPeople[mode].find(a=>a[0]===id)[1];
+  demoAccount={mode,id,name};
+  if(isTeacher){switchPortal(mode);return;}
+  const suggested=target?.g&&grade(target.g)?target.g:4;
+  app.innerHTML=`<section class="auth-wrap"><aside class="auth-aside"><div class="portal-eyebrow">${icon('race',22)} Itqan · student account</div><h2>Make it your grade</h2><p>Your practice and progress follow this demo account, even if you change grades.</p></aside><div class="auth-body"><div class="auth-tag">Demo email verified</div><h3>Choose your stage or grade</h3><label for="mockgrade">Grade</label><select id="mockgrade">${STAGE_NAMES.map(stage=>`<optgroup label="${stage[stage.length-1]}">${stage.slice(0,-1).map(g=>`<option value="${g}"${g===suggested?' selected':''}>Grade ${g}</option>`).join('')}</optgroup>`).join('')}</select><button id="mock-start" class="btn big">Start playing</button><button id="mock-cancel" class="soft-btn" style="margin-top:12px">Cancel and sign out</button></div></section>`;
+  $('#mock-cancel').onclick=viewPortal;
+  $('#mock-start').onclick=()=>{const g=Number($('#mockgrade').value);demoAccount.grade=g;portalMode='student';roleBar();if(target?.g===g&&unit(g,target.u)&&lesson(g,target.u,target.l))viewLesson(g,target.u,target.l);else viewUnits(g);};
+ };
+ $('#mock-enter').onclick=enter;
+ const register=$('#mock-register');if(register)register.onclick=enter;
+}
+
+function demoProgress(){
+ if(!demoAccount)return;
+ openStage('My progress · demo','Private view');
+ const rows=demoResults();
+ $('#stbody').innerHTML=`<div class="progress-panel"><p class="portal-eyebrow">${icon('target',20)} My progress</p><h2>${esc(demoAccount.name)}</h2><p>Only progress for this synthetic profile is shown. This mock stores it in this browser; no account is connected to a server.</p>${rows.length?`<ul class="result-list">${rows.map(r=>`<li><strong>${esc(r.lesson)}</strong><small>Grade ${r.grade} · ${esc(r.unit)} · ${esc(r.game)}</small><span>${r.possible!=null?`${r.score} / ${r.possible}`:r.score}</span></li>`).join('')}</ul>`:'<div class="empty-progress">Nothing saved yet. Finish a tier in a pilot lesson, then check back.</div>'}<button class="btn ghost" id="progress-done">Back to game bank</button></div>`;
+ $('#progress-done').onclick=closeStage;
+}
+
+function roleBar(){
+ const root=$('#rolebar');
+ if(!portalMode){root.replaceChildren();return;}
+ root.innerHTML=`<span class="mode-chip">${portalMode==='teacher'?icon('book',17)+' Teacher workspace':icon('race',17)+' Student play'}${demoAccount?' · '+esc(demoAccount.name):' · Guest'}</span><div class="role-actions">${demoAccount?'<button class="soft-btn" id="progress-mock">My progress</button><button class="soft-btn" id="switchrole">Sign out</button>':'<button class="soft-btn" id="switchrole">Both entrances</button>'}</div>`;
+ $('#switchrole').onclick=viewPortal;
+ const progress=$('#progress-mock');if(progress)progress.onclick=demoProgress;
+}
+function viewPortal(){
+ portalMode='';demoAccount=null;guestClassic=false;nav={g:null,u:null,l:null};closeStage();saveHash();roleBar();crumbs.replaceChildren();
+ app.innerHTML=`<section class="portal"><div class="portal-eyebrow">${icon('target',20)} English Department · Term 2</div><h2>Choose your entrance</h2><p>Try the teacher and student entrances for Grades 1–12. No real accounts are connected in this preview.</p><div class="portal-grid"><button class="portal-card teacher-card" id="teacherentry">${icon('book',32)}<span class="portal-title">Teacher entrance</span><span class="portal-desc">Browse lessons, preview question levels and copy a student link.</span><span class="portal-link">Open teacher workspace <span aria-hidden="true">›</span></span></button><button class="portal-card student-card" id="studententry">${icon('race',32)}<span class="portal-title">Student entrance</span><span class="portal-desc">Choose a lesson, play a game and build up from Easy to Hard.</span><span class="portal-link">Start playing <span aria-hidden="true">›</span></span></button></div><div class="preview-classic"><button class="soft-btn" id="classicentry">Play the games without signing in</button><p class="portal-note">Demo accounts only. Do not enter real information; scores are not sent to the school.</p></div></section>`;
+ $('#teacherentry').onclick=()=>mockAccess('teacher');$('#studententry').onclick=()=>mockAccess('student');
+ $('#classicentry').onclick=()=>{guestClassic=true;switchPortal('student');};
+}
+function bloomPilot(){
+ const links=Object.keys(BLOOM_DATA).map(k=>{const [g,u,l]=k.split('/').map(Number), L=lesson(g,u,l);return `<li><a href="#${new URLSearchParams(guestClassic?{g,u,l}:{mode:portalMode,g,u,l})}"><strong>Grade ${g}</strong> · ${esc(L.title)}</a></li>`;}).join('');
+ return `<section class="bloom-shell pilot"><h3>Tiered practice pilot</h3><p class="bloom-meta">Try all three levels in these 9 lessons. All grades still have their classic games.</p><details><summary>See the pilot lessons</summary><ul>${links}</ul></details></section>`;
+}
+function teacherPreview(pack){
+ if(!pack)return '<p class="bloom-meta">Classic games are available. Tiered practice is not ready for this lesson.</p>';
+ return `<details class="teacher-preview"><summary>Preview questions, answers and rubric</summary>${BLOOM_BANDS.map(b=>`<section class="teacher-band"><h4>${b.name} <span>${b.focus}</span></h4>${b.ids.map(i=>{if(i===5)return `<p><strong>Create:</strong> ${esc(pack.create[0])}</p><ul>${pack.create.slice(1,4).map(r=>`<li>${esc(r)}</li>`).join('')}</ul><p><strong>Sample response:</strong> ${esc(pack.create[4])}</p>`;const q=pack.mc[i];return `<p><strong>${BLOOM_SKILLS[i]}:</strong> ${esc(q[0])}<br><span class="teacher-key">${esc(q[1])}</span></p>`;}).join('')}</section>`).join('')}</details>`;
+}
+function bloomSection(pack){
+ const share=portalMode==='teacher'?`<div class="share-tools"><button id="copy-play" class="soft-btn">Copy student lesson link</button><span id="share-status" role="status"></span></div>`:'';
+ if(!pack)return `<div class="bloom-shell">${share}<p class="bloom-meta">Classic games are available. Tiered practice is not ready for this lesson.</p></div>`;
+ return `<section class="bloom-shell"><div class="portal-eyebrow">${icon('target',20)} Thinking skills</div><h3>From Easy to Hard</h3><p class="bloom-meta">${portalMode==='teacher'?'Five answer-keyed questions and one task with a three-criterion rubric.':'Warm up, solve a new problem, then explain and create.'}</p>${share}<div class="bloom-grid">${BLOOM_BANDS.map((b,i)=>`<button class="band band-${i}" data-tier="${i}"><strong>${b.name}</strong><small>${b.focus}</small><small>${i===2?'Question + creative task':'2 questions'}</small></button>`).join('')}</div>${portalMode==='teacher'?teacherPreview(pack):''}</section>`;
+}
+function studentLink(g,u,l){const url=new URL(location.href);url.hash=new URLSearchParams({mode:'student',g,u,l}).toString();return url.href;}
+function bindBloom(g,u,l,pack){
+ app.querySelectorAll('[data-tier]').forEach(el=>el.onclick=()=>playBloom(pack,Number(el.dataset.tier)));
+ const copy=$('#copy-play');
+ if(copy)copy.onclick=async()=>{const url=studentLink(g,u,l),status=$('#share-status');
+  try{await navigator.clipboard.writeText(url);status.textContent='Student link copied.';}
+  catch{status.replaceChildren();const input=document.createElement('input');input.className='student-url';input.setAttribute('aria-label','Student lesson link');input.readOnly=true;input.value=url;status.append(input);input.focus();input.select();}
+ };
+}
+function playBloom(pack,band){
+ const tier=BLOOM_BANDS[band];
+ let pos=0,right=0,locked=false;
+ openStage(`${tier.name} | ${tier.focus}`,'0 correct');
+ const body=$('#stbody');
+ const end=()=>{
+  const total=band===2?1:2;
+  const saved=saveMockResult(tier.name+' · Thinking skills',right,total);
+  body.innerHTML=`<section class="end tier-end"><div class="emoji">${icon('trophy',55)}</div><h2>${tier.name} complete</h2><div class="score-big">${right} / ${total}</div><p>Answer-keyed questions correct.${band===2?' Use the checklist separately for the Create task.':''}</p>${saved?`<p class="demo-saved">${esc(saved)}</p>`:''}${band<2?`<button class="btn big" id="nextband">Try ${BLOOM_BANDS[band+1].name}</button>`:''}<button class="btn ghost big" id="backtier">Back to lesson</button></section>`;
+  $('#backtier').onclick=closeStage;if(band<2)$('#nextband').onclick=()=>playBloom(pack,band+1);
+ };
+ const next=()=>{
+  if(pos>=tier.ids.length)return end();
+  const i=tier.ids[pos];
+  if(i===5){
+    const [prompt,...steps]=pack.create;
+    body.innerHTML=`<section class="create-shell"><div class="portal-eyebrow">Task 2 of 2 · Create</div><h2>${esc(prompt)}</h2><p>Write your answer on paper or say it aloud. It is not submitted or stored by this site.</p><h3>Check your work</h3><div class="rubric">${steps.slice(0,3).map((x,j)=>`<label><input type="checkbox" data-check="${j}"><span>${esc(x)}</span></label>`).join('')}</div><details><summary>See a sample response after trying</summary><p>${esc(steps[3])}</p></details><button class="btn big" id="finishcreate">Finish Hard</button></section>`;
+    $('#finishcreate').onclick=end;
+    return;
+  }
+  const [q,...rest]=pack.mc[i];const answers=rest.slice(0,4),order=shuffle([0,1,2,3]);locked=false;
+  body.innerHTML=`<div class="count-line">Question ${pos+1} of ${tier.ids.length} · ${BLOOM_SKILLS[i]}</div><div class="qtext">${esc(q)}</div><div class="opts">${order.map((j,k)=>`<button class="opt" data-answer="${j}"><span class="k">${'ABCD'[k]}</span><span>${esc(answers[j])}</span></button>`).join('')}</div><p class="tier-feedback" id="tier-feedback" role="status"></p><button class="btn big" id="tier-next" hidden>Continue</button>`;
+  body.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>{
+    if(locked)return;locked=true;
+    const correct=Number(btn.dataset.answer)===0;
+    if(correct){right++;sGood();}else{sBad();btn.classList.add('wrong');}
+    body.querySelector('[data-answer="0"]').classList.add('right');
+    body.querySelectorAll('[data-answer]').forEach(el=>el.setAttribute('aria-disabled','true'));
+    setScore(`${right} correct`);$('#tier-feedback').textContent=`${correct?'Correct.':'Not quite.'} ${rest[4]}`;
+    $('#tier-next').hidden=false;
+  });
+  $('#tier-next').onclick=()=>{if(locked){pos++;next();}};
+ };
+ next();
+}
+
 /* ---------- boot ---------- */
-(function boot(){const h=location.hash;const m=g=>{const r=new RegExp(g+"=(\\d+)").exec(h);return r?+r[1]:null;};
-  const gg=m("g"),uu=m("u"),ll=m("l");
-  try{if(gg&&grade(gg)){if(uu!=null&&unit(gg,uu)){if(ll!=null&&lesson(gg,uu,ll))viewLesson(gg,uu,ll);else viewLessons(gg,uu);}else viewUnits(gg);}else viewGrades();}catch(e){viewGrades();}})();
+function boot(){closeStage();const params=new URLSearchParams(location.hash.slice(1));const number=key=>{const v=params.get(key);return v&&/^\d+$/.test(v)?Number(v):null;};
+ const gg=number('g'),uu=number('u'),ll=number('l'),mode=params.get('mode');
+ portalMode=mode==='teacher'?'teacher':mode==='student'||gg?'student':'';
+ if(demoAccount&&demoAccount.mode!==portalMode)demoAccount=null;
+ roleBar();
+ guestClassic=mode!=='teacher'&&mode!=='student'&&!!gg;
+ if(portalMode==='student'&&!demoAccount&&!guestClassic){mockAccess('student',{g:gg,u:uu,l:ll});return;}
+ if(gg&&grade(gg)){if(uu!=null&&unit(gg,uu)){if(ll!=null&&lesson(gg,uu,ll))viewLesson(gg,uu,ll);else viewLessons(gg,uu);}else viewUnits(gg);}else if(portalMode)viewGrades();else viewPortal();}
+window.addEventListener('hashchange',boot);boot();
 </script>
 </body>
 </html>
